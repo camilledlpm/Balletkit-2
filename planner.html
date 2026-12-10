@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Lesson Planner · BalletKit</title>
+  <meta name="claude:search" content="BalletKit, a multi-page website for ballet teachers in burgundy and cream: home with background video, Learn (themes, guide, AI lesson planner), Events and Shows. Visitors browse class themes, events and classical ballets, and build a lesson plan step by step.">
+  <meta name="description" content="BalletKit — your guide to teaching ballet.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="BalletKit home"><img src="images/logo.png" alt="BalletKit logo"></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="learn.html" aria-current="page">Learn</a>
+      <a href="events.html">Events</a>
+      <a href="shows.html">Shows</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <a class="go-back" href="learn.html" aria-label="Go back"><span>Go<br>back</span><span>→</span></a>
+
+    <section class="container" id="intro">
+      <h1 class="page-title">LEARN</h1>
+      <p class="page-subtitle">AI LESSON PLANNER - FROM IDEA TO MOVEMENT</p>
+      <p class="page-subtitle" style="font-size:22px;max-width:520px;margin:12px auto 0">Plan your next dance class in minutes with personalised exercises, music and teaching ideas.</p>
+      <div class="planner-intro">
+        <div class="story">Every great dance lesson starts with an idea. Whether you want to work on technique, explore musicality or encourage creativity, we're here to help you bring your vision to life. Answer a few questions about your students, your goals and your teaching preferences, and let BalletKit create a personalised lesson plan designed especially for your class. Let's make your next lesson inspiring, meaningful and fun!</div>
+        <figure>
+          <img src="images/planner-intro.png" alt="Teacher speaking to seated dancers">
+          <a class="btn" href="#planner-start">Let’s dance !</a>
+        </figure>
+      </div>
+    </section>
+
+    <section id="planner-start" class="stepper-wrap">
+      <div class="container">
+        <h2 class="planner-title">AI LESSON PLANNER</h2>
+        <p class="planner-step-name" id="step-name">Your class</p>
+        <ol class="stepper" aria-label="Progress"><li>1</li><li>2</li><li>3</li><li>4</li></ol>
+      </div>
+    </section>
+
+    <form class="container" id="planner" novalidate>
+      <!-- STEP 1 -->
+      <div class="step active" data-step="1">
+        <div class="step-grid">
+          <div class="panel">
+            <span class="pill">Your students</span>
+            <fieldset class="fieldset"><legend>Age group</legend><div class="options"><label class="opt"><input type="radio" name="age" value="3 - 5 years"> 3 - 5 years</label><label class="opt"><input type="radio" name="age" value="9 - 12 years"> 9 - 12 years</label><label class="opt"><input type="radio" name="age" value="17+ years"> 17+ years</label><label class="opt"><input type="radio" name="age" value="6 - 8 years"> 6 - 8 years</label><label class="opt"><input type="radio" name="age" value="13 - 16 years"> 13 - 16 years</label><label class="opt"><input type="radio" name="age" value="Adults"> Adults</label></div></fieldset>
+            <fieldset class="fieldset"><legend>Dance level</legend><div class="options"><label class="opt"><input type="radio" name="level" value="Beginner"> Beginner</label><label class="opt"><input type="radio" name="level" value="Intermediate"> Intermediate</label><label class="opt"><input type="radio" name="level" value="Advanced"> Advanced</label></div></fieldset>
+            <fieldset class="fieldset"><legend>Class duration</legend><div class="options options--4"><label class="opt"><input type="radio" name="duration" value="45min"> 45min</label><label class="opt"><input type="radio" name="duration" value="1h"> 1h</label><label class="opt"><input type="radio" name="duration" value="90min"> 90min</label><label class="opt"><input type="radio" name="duration" value="2h"> 2h</label></div></fieldset>
+          </div>
+          <div>
+            <div class="panel">
+              <span class="pill">Your dance style</span>
+              <div class="options options--1"><label class="opt"><input type="radio" name="style" value="Classical ballet"> Classical ballet</label><label class="opt"><input type="radio" name="style" value="Contemporary ballet"> Contemporary ballet</label><label class="opt"><input type="radio" name="style" value="Modern ballet"> Modern ballet</label><label class="opt"><input type="radio" name="style" value="Mixed"> Mixed</label></div>
+            </div>
+            <div class="step-actions"><button class="btn" data-go="2">NEXT</button></div>
+            <p class="error" role="alert" style="text-align:right;margin-top:8px"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step" data-step="2">
+        <div class="stack">
+          <div class="panel"><span class="pill">Your objectives</span><div class="options"><label class="opt"><input type="checkbox" name="objective" value="Technique"> Technique</label><label class="opt"><input type="checkbox" name="objective" value="Balance"> Balance</label><label class="opt"><input type="checkbox" name="objective" value="Memory"> Memory</label><label class="opt"><input type="checkbox" name="objective" value="Musicality"> Musicality</label><label class="opt"><input type="checkbox" name="objective" value="Flexibility"> Flexibility</label><label class="opt"><input type="checkbox" name="objective" value="Strength"> Strength</label><label class="opt"><input type="checkbox" name="objective" value="Coordination"> Coordination</label><label class="opt"><input type="checkbox" name="objective" value="Creativity"> Creativity</label><label class="opt"><input type="checkbox" name="objective" value="Confidence"> Confidence</label></div></div>
+          <div class="panel"><span class="pill">Music type</span><div class="options"><label class="opt"><input type="checkbox" name="music" value="Classical"> Classical</label><label class="opt"><input type="checkbox" name="music" value="Contemporary"> Contemporary</label><label class="opt"><input type="checkbox" name="music" value="Jazzy"> Jazzy</label><label class="opt"><input type="checkbox" name="music" value="Pop"> Pop</label><label class="opt"><input type="checkbox" name="music" value="Instrumental"> Instrumental</label><label class="opt"><input type="checkbox" name="music" value="No preference"> No preference</label></div></div>
+          <p class="section-label">Types of exercises</p>
+          <div class="exercise-grid">
+            <div class="panel">
+              <div class="exercise-head"><span class="pill">Barre</span><img src="images/planner-barre.png" alt="" aria-hidden="true"></div>
+              <div class="options options--1"><label class="opt"><input type="checkbox" name="barre" value="Demi-pliés"> Demi-pliés</label><label class="opt"><input type="checkbox" name="barre" value="Battements tendus"> Battements tendus</label><label class="opt"><input type="checkbox" name="barre" value="Ronds de jambe"> Ronds de jambe</label><label class="opt"><input type="checkbox" name="barre" value="Développés"> Développés</label><label class="opt"><input type="checkbox" name="barre" value="Grands battements"> Grands battements</label><label class="opt"><input type="checkbox" name="barre" value="Relevés"> Relevés</label></div>
+            </div>
+            <div class="panel">
+              <div class="exercise-head"><span class="pill">Center</span><img src="images/planner-center.png" alt="" aria-hidden="true"></div>
+              <div class="options options--1"><label class="opt"><input type="checkbox" name="center" value="Port de bras"> Port de bras</label><label class="opt"><input type="checkbox" name="center" value="Adage"> Adage</label><label class="opt"><input type="checkbox" name="center" value="Pirouette preparation"> Pirouette preparation</label><label class="opt"><input type="checkbox" name="center" value="Little allegro"> Little allegro</label><label class="opt"><input type="checkbox" name="center" value="Coordination exercises"> Coordination exercises</label><label class="opt"><input type="checkbox" name="center" value="Stretching"> Stretching</label></div>
+            </div>
+          </div>
+        </div>
+        <div class="step-actions"><button class="btn btn--ghost" data-go="1">BACK</button><button class="btn" data-go="3">NEXT</button></div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step" data-step="3">
+        <div class="pref-grid">
+          <div class="stack">
+            <div class="panel"><span class="pill">Atmosphere</span><div class="options options--1"><label class="opt"><input type="radio" name="atmosphere" value="Playful"> Playful</label><label class="opt"><input type="radio" name="atmosphere" value="Technical"> Technical</label><label class="opt"><input type="radio" name="atmosphere" value="Creative"> Creative</label><label class="opt"><input type="radio" name="atmosphere" value="Balanced"> Balanced</label></div></div>
+            <div class="panel"><span class="pill">Anything to add</span><label class="sr-only" for="note">Anything to add</label><textarea id="note" placeholder="..."></textarea></div>
+          </div>
+          <figure><img src="images/planner-dancer.png" alt="Collage of a dancer with many arms and legs"></figure>
+          <div class="discover-wrap">
+            <button class="btn discover" data-go="4">Discover your plan</button>
+            <p class="error" role="alert" style="text-align:center;margin-top:8px"></p>
+            <div class="step-actions" style="justify-content:center"><button class="btn btn--ghost" data-go="2" style="width:auto;padding:0 24px;font-size:22px">BACK</button></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 4 : résultat fixe, identique à la maquette Figma -->
+      <div class="step" data-step="4">
+        <div class="summary"><span>Age : 9-12 years</span><span>Level : Intermediate</span><span>Duration : 1h</span><span>Music : Instrumental</span></div>
+        <div class="result-grid">
+          <div class="result-side">
+          <aside class="objectives"><span class="pill pill--light">Objectives</span>
+            <h4>Technical precision</h4><p>Improve the accuracy of classical ballet movements, focusing on correct posture, alignment and placement.</p>
+            <h4>Musicality</h4><p>Develop musical awareness by learning to interpret rhythm, tempo and phrasing through movement.</p>
+            <h4>Coordination</h4><p>Strengthen coordination between arms, legs and upper body while maintaining control and fluidity.</p>
+          </aside>
+          <div class="music"><span class="pill pill--light">Music</span>
+              <!-- Lien de la playlist : remplace l'adresse ci-dessous par celle de ta playlist -->
+              <a href="https://open.spotify.com/search/ballet%20class%20instrumental/playlists" target="_blank" rel="noopener" id="playlist">Instrumental playlist ↗</a>
+            </div>
+          </div>
+          <div class="lesson"><span class="pill pill--light">Lesson</span>
+            <ol>
+              <li><div><h4>Warm-up</h4><p>Gentle warm-up to activate the body, mobilise the joints and prepare the muscles.</p></div><span class="time">5min</span></li>
+              <li><div><h4>Barre work</h4><p>Demi-pliés, battements tendus, ronds de jambe and développés, focusing on posture and technique.</p></div><span class="time">15min</span></li>
+              <li><div><h4>Center work</h4><p>Port de bras, adage and pirouette preparation to develop balance, control and coordination.</p></div><span class="time">15min</span></li>
+              <li><div><h4>Allegro</h4><p>Little allegro and simple jump combinations to work on rhythm, musicality and lightness.</p></div><span class="time">15min</span></li>
+              <li><div><h4>Choreography</h4><p>Combine the movements learned during class into a short musical combination.</p></div><span class="time">7min</span></li>
+              <li><div><h4>Cool-down</h4><p>Gentle stretching and breathing exercises to relax the body.</p></div><span class="time">3min</span></li>
+            </ol>
+          </div>
+        </div>
+        <div class="result-bottom">
+          <div class="result-actions">
+            <a class="btn" href="docs/BalletKit-lesson-plan.pdf" download="BalletKit-lesson-plan.pdf" target="_blank" rel="noopener">DOWNLOAD</a>
+            <a class="btn" href="#" id="again">DO IT AGAIN</a>
+          </div>
+        </div>
+      </div>
+    </form>
+
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="learn.html">Learn</a><a href="events.html">Events</a><a href="shows.html">Shows</a>
+    </nav>
+    <p>BalletKit — Your guide to teaching ballet.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
